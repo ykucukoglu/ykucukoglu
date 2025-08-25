@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Yasemen Küçükoğlu
 
-<!--
-**ykucukoglu/ykucukoglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Full-Stack Software Engineer** building scalable SaaS platforms, modernizing legacy systems, and delivering impactful web solutions.  
+🚀 Strong background in **.NET Core / C# backend** development, with growing expertise in **React.js frontend**.  
+🌱 Passionate about clean architectures, **microservices**, performance optimization, and continuous learning.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+- **Backend & APIs:** C#, .NET Core, ASP.NET, ASP.NET Web Forms, ADO.NET, Entity Framework Core, SignalR, Hangfire  
+- **API Features:** RESTful APIs, Swagger / OpenAPI, JWT Authentication, Identity, Role-Based Authorization  
+- **Frontend:** JavaScript, React.js (learning), AngularJS, HTML, CSS, Bootstrap, Responsive Design  
+- **Databases:** PostgreSQL, Microsoft SQL Server (MSSQL), MySQL, Redis  
+- **Architecture & Patterns:** Onion Architecture, Layered Architecture, Microservices (learning), Design Patterns, Clean Architecture  
+- **Cloud & DevOps:** AWS (EC2, RDS, S3), Azure DevOps, IIS, Git, GitHub, Bitbucket  
+- **Other Tools & Methodologies:** Power BI Embedded, Scrum/Agile
+
+
+---
+
+## 📫 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/yasemen-kucukoglu/)  
+
+---
+
+✨ _Currently focusing on building **.NET APIs**, learning **React.js**, and deepening knowledge in **Microservices Architecture**._
